@@ -1,7 +1,7 @@
 Welcome to the Hadoop_self_Projects wiki!
 
 -----------------------------------------------------
-Starting the 1st project "DataLake" - Lambda architecture driven datalake (Video book)
+Starting the 1st project "DataLake" - Lambda architecture driven datalake
 Data Lake for Enterprises by Pankaj Misra; Tomcy John Published by Packt Publishing, 2017 
 
 Books refered in https://www.safaribooksonline.com/library/view/data-lake-development/9781785888083/
