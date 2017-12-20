@@ -1,5 +1,11 @@
 Welcome to the Hadoop_self_Projects wiki!
 
+
+Tweet Analysis Using Lambda Architecture
+Lambda architecture can help you process massive quantities of data — even on websites with tons of it, such as Twitter.
+
+https://dzone.com/articles/twitters-tweets-analysis-using-lambda-architecture
+
 -----------------------------------------------------
 **# Starting the 1st project "DataLake" - Lambda architecture driven datalake**
 Data Lake for Enterprises by Pankaj Misra; Tomcy John Published by Packt Publishing, 2017 
