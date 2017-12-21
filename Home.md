@@ -1,8 +1,17 @@
 Welcome to the Hadoop_self_Projects wiki!
 
 Dec 21 2017
+downloaded code from below site
 https://github.com/knoldus/Lambda-Arch-Spark
+
+setup sbt using below site
+http://www.scala-sbt.org/1.0/docs/Installing-sbt-on-Linux.html
+
+Created below directory and working inlocal
+/home/guru/lambda/Lambda-Arch-Spark-master#
+===================================================================================
 https://blog.knoldus.com/2017/01/31/twitters-tweets-analysis-using-lambda-architecture/
+
 
 =================
 
