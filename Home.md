@@ -1,5 +1,10 @@
 Welcome to the Hadoop_self_Projects wiki!
 
+Dec 21 2017
+https://github.com/knoldus/Lambda-Arch-Spark
+https://blog.knoldus.com/2017/01/31/twitters-tweets-analysis-using-lambda-architecture/
+
+=================
 
 Tweet Analysis Using Lambda Architecture
 Lambda architecture can help you process massive quantities of data — even on websites with tons of it, such as Twitter.
