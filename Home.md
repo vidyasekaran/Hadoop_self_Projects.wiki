@@ -15,6 +15,9 @@ https://blog.knoldus.com/2017/01/31/twitters-tweets-analysis-using-lambda-archit
 
 =================
 
+for Lambda architecture we need use below (Dec 21 2017)
+https://github.com/OryxProject/oryx
+
 Tweet Analysis Using Lambda Architecture
 Lambda architecture can help you process massive quantities of data — even on websites with tons of it, such as Twitter.
 
