@@ -16,6 +16,8 @@ https://blog.knoldus.com/2017/01/31/twitters-tweets-analysis-using-lambda-archit
 =================
 
 for Lambda architecture we need use below (Dec 21 2017)
+Oryx 2 is a realization of the lambda architecture built on Apache Spark and Apache Kafka, but with specialization for real-time large scale machine learning. It is a framework for building applications, but also includes packaged, end-to-end applications for collaborative filtering, classification, regression and clustering
+
 https://github.com/OryxProject/oryx
 
 Tweet Analysis Using Lambda Architecture
